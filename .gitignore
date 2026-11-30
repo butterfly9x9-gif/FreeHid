@@ -1,0 +1,5 @@
+/build/
+/out/
+/.vs/
+/SOURCE-MANIFEST.json
+CMakeUserPresets.json
